@@ -1,13 +1,27 @@
-<!-- Generated from docs/ by scripts/sync_wiki.py. -->
+**[[Home]]**
 
-- [siox documentation](Home)
-- [Architecture](architecture)
-- [Native DWARF acceptance](dwarf-audit)
-- [Interoperability](interoperability)
-- [Language design review](language-design-review)
-- [siox Phase 1 — Digital Language Specification](language)
-- [Phase 1 exit audit](phase1-audit)
-- [siox roadmap](roadmap)
-- [Simulation](simulation)
-- [The siox standard library](std)
-- [Testing](testing)
+**Start**
+- [[Getting Started]]
+- [[FAQ]]
+
+**Language**
+- [[Entities and Hierarchy]]
+- [[Types]]
+- [[Processes and Time]]
+- [[Expressions and Operators]]
+- [[Functions and Traits]]
+- [[Macros and Attributes]]
+
+**Testing**
+- [[Testbenches]]
+- [[Debugging]]
+
+**Using siox**
+- [[Standard Library]]
+- [[Calling C]]
+- [[Embedding and Editors]]
+
+**Project**
+- [[How the Compiler Works]]
+- [[Contributing]]
+- [Project board](https://github.com/orgs/Siox-lang/projects/1)

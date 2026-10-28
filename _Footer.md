@@ -1,0 +1,1 @@
+The [reference documentation](https://github.com/Siox-lang/siox-paper/blob/main/docs/README.md) is the authority on syntax and semantics; this wiki is the guide. Something wrong or missing? Edit the page, or open an [issue](https://github.com/Siox-lang/sioxc/issues).
